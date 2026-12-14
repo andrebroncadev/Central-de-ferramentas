@@ -1,7 +1,7 @@
 {
   "name": "Central de Ferramentas · EBIMOB",
   "short_name": "Central EBIMOB",
-  "description": "Central de ferramentas internas da EBIMOB e RE/MAX Soul.",
+  "description": "Central de ferramentas internas da EBIMOB.",
   "lang": "pt-BR",
   "start_url": "./#inicio",
   "scope": "./",
