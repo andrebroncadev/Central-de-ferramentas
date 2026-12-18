@@ -1,0 +1,20 @@
+{
+  "rewrites": [
+    {
+      "source": "/favicon-32.png",
+      "destination": "/api/icon-png?size=32"
+    },
+    {
+      "source": "/apple-touch-icon.png",
+      "destination": "/api/icon-png?size=180"
+    },
+    {
+      "source": "/icon-192.png",
+      "destination": "/api/icon-png?size=192"
+    },
+    {
+      "source": "/icon-512.png",
+      "destination": "/api/icon-png?size=512"
+    }
+  ]
+}
